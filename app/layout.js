@@ -1,1 +1,38 @@
-m�눧��bu��g���i�V���c�K��ڱ��[�颊w��(����ۭ�n����ܡם��i�۩�{h�)޲��zx-�{��^r�^u�(u触�a��iv+)����+&z��袞���zn���yןj�m~��ا�����h��n���yןj�m~���.
+import "./globals.css";
+
+const siteUrl = "https://itamaeryori-atsumi-susukino.vercel.app";
+const title = "板前料理 渥美｜すすきの 和食 Omakase restaurant";
+const description =
+  "札幌・すすきの駅徒歩3分の日本料理店、板前料理 渥美。北海道の旬の魚介、鮪叩き、北寄素焼き、酒焼き、旬のおまかせコースをご案内。営業時間17:00〜23:00、電話011-212-1603。";
+
+export const metadata = {
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "ja_JP",
+    url: siteUrl,
+    siteName: title,
+    title,
+    description:
+      "北海道の旬を、板前の手仕事で。すすきの駅徒歩3分の日本料理・おまかせ料理店。",
+    images: [{ url: "/og.jpg", width: 1536, height: 1024, alt: title }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description: "すすきの駅徒歩3分。旬の魚介とおまかせ料理を味わう日本料理店。",
+    images: ["/og.jpg"],
+  },
+  robots: { index: true, follow: true },
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="ja">
+      <body>{children}</body>
+    </html>
+  );
+}

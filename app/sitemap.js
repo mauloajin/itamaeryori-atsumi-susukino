@@ -1,1 +1,10 @@
-m«ëˆ§½©buªàºg§µªiþÈ­zf©ŽÅ,j›jÇºà7an{¦Š)ßŠW¨¢ë_ŠW›n·š‘ºÞjG§r‡^v‹­¦ën¦)í¢X§zÊ•éà¶î˜7]yÊy×œ¡×¢ž›­†¥¥Ø¬¦V²¶¬™ë,j¢Šzn¶)éº×â•ç^}«¥µú+²×bžŠ.¶›­¢ëiº×â•ç^}«¥µú+²×hº
+export default function sitemap() {
+  return [
+    {
+      url: "https://itamaeryori-atsumi-susukino.vercel.app/",
+      lastModified: new Date("2026-08-18"),
+      changeFrequency: "weekly",
+      priority: 1,
+    },
+  ];
+}
