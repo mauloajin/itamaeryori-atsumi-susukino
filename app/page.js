@@ -51,7 +51,7 @@ const faqs = [
 ];
 
 const areasJa = [
-  "板前料理 渥美", "板前料理渥美", "渥美 すすきの", "札幌", "札幌市", "札幌市中央区",
+  "板前料理 渥美", "板前料理 渥美", "渥美 すすきの", "札幌", "札幌市", "札幌市中央区",
   "すすきの", "すすきの駅", "すすきの駅5番出口", "南5条西4丁目", "南五条西四丁目",
   "ニュー美松ビル", "豊水すすきの", "狸小路", "大通", "中島公園", "北海道", "札幌旅行",
 ];
@@ -90,8 +90,8 @@ const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": `${siteUrl}/#restaurant`,
-  name: formalName,
-  alternateName: [storeName, "板前料理渥美", romanizedName, "Itamae Ryori Atsumi"],
+  name: "板前料理 渥美",
+  alternateName: [storeName, "板前料理 渥美", romanizedName, "Itamae Ryori Atsumi"],
   url: siteUrl,
   description:
     "札幌・すすきので、北海道の旬の魚介と板前の手仕事を生かした日本料理、おまかせ料理を提供する店。",
@@ -150,10 +150,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label={`${storeName} トップ`}>
-          <span className="brand-jp">板前料理 渥美</span>
-          <span className="brand-en">ITAMAERYORI ATSUMI · SUSUKINO</span>
-        </a>
+        <a className="brand google-store-brand" href="#top" aria-label={`${storeName} トップ`}>{"板前料理 渥美"}</a>
         <nav aria-label="メインナビゲーション">
           <a href="#story">渥美について</a>
           <a href="#cuisine">料理</a>
@@ -175,7 +172,7 @@ export default function Home() {
           </div>
           <div className="hero-copy">
             <p className="hero-kicker">札幌・すすきの　日本料理／板前料理／おまかせ</p>
-            <h1><small>板前料理</small>渥美<small>ITAMAERYORI ATSUMI</small></h1>
+            <h1 className="google-store-title">{"板前料理 渥美"}</h1>
             <p className="hero-line">北海道の旬を、<br />一皿ずつ、丁寧に。</p>
             <p className="hero-lead">
               すすきの駅から徒歩3分。北海道の魚介を中心に、<br />仕入れと素材に合わせた板前料理をお楽しみください。
@@ -209,7 +206,7 @@ export default function Home() {
             <article><span>二</span><h3>板前の火入れ</h3><p>鮮度だけに頼らず、焼き、酒焼き、揚げなど素材に合う仕事を選びます。</p></article>
             <article><span>三</span><h3>一品とおまかせ</h3><p>好みで選ぶ一品料理と、旬の流れを楽しむおまかせコースがあります。</p></article>
           </div>
-        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="板前料理渥美の料理・店内写真" width="1179" height="877" loading="lazy" /><figcaption>板前料理渥美</figcaption></figure>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="板前料理渥美の料理・店内写真" width="1179" height="877" loading="lazy" /><figcaption>{"板前料理 渥美"}</figcaption></figure>
 
         <section className="section-ink" id="cuisine">
           <SectionTitle index="02" en="SEASONAL CUISINE" light>北海道の海から、今夜の一皿へ。</SectionTitle>
@@ -239,7 +236,7 @@ export default function Home() {
           <div className="info-grid">
             <dl className="info-list">
               <div><dt>正式店名</dt><dd>{formalName}</dd></div>
-              <div><dt>店舗名</dt><dd>{storeName}</dd></div>
+              <div><dt>店舗名</dt><dd>{"板前料理 渥美"}</dd></div>
               <div><dt>所在地</dt><dd>〒064-0805<br />{address}</dd></div>
               <div><dt>電話番号</dt><dd><a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></dd></div>
               <div><dt>営業時間</dt><dd>17:00〜23:00<small>臨時休業は公式の新着情報でご確認ください</small></dd></div>
@@ -335,7 +332,7 @@ export default function Home() {
       </main>
 
       <footer>
-        <div className="footer-brand"><strong>{storeName}</strong><span>すすきの 和食 Omakase restaurant</span></div>
+        <div className="footer-brand google-store-brand">{"板前料理 渥美"}</div>
         <address>{address}<br /><a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a><br />17:00〜23:00／日曜定休</address>
         <div className="footer-links"><a href="#top">ページ上部へ ↑</a><a href={officialUrl} target="_blank" rel="noreferrer">公式サイト ↗</a><a href={mapUrl} target="_blank" rel="noreferrer">Googleマップ ↗</a></div>
         <p className="footer-note">営業時間・料理・価格などは変更される場合があります。ご来店前に店舗へ最新情報をご確認ください。</p>

@@ -1,3 +1,4 @@
+import "./google-name.css";
 import "./globals.css";
 
 const siteUrl = "https://itamaeryori-atsumi-susukino.vercel.app";
@@ -5,7 +6,7 @@ const title = "板前料理 渥美｜すすきの 和食 Omakase restaurant";
 const description =
   "札幌・すすきの駅徒歩3分の日本料理店、板前料理 渥美。北海道の旬の魚介、鮪叩き、北寄素焼き、酒焼き、旬のおまかせコースをご案内。営業時間17:00〜23:00、電話011-212-1603。";
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
@@ -39,3 +40,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"板前料理 渥美", openGraph:{...originalMetadata.openGraph,title:"板前料理 渥美"},twitter:{...originalMetadata.twitter,title:"板前料理 渥美"}};
