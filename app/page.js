@@ -165,7 +165,7 @@ export default function Home() {
       </header>
 
       <main id="top">
-        <section className="hero" aria-labelledby="hero-title">
+        <section className="hero refreshHero" aria-labelledby="hero-title"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="板前料理渥美の店舗写真" width="1179" height="1003" fetchPriority="high" />
           <div className="hero-art" aria-hidden="true">
             <span className="moon" />
             <span className="ink-stroke one" />
@@ -175,11 +175,7 @@ export default function Home() {
           </div>
           <div className="hero-copy">
             <p className="hero-kicker">札幌・すすきの　日本料理／板前料理／おまかせ</p>
-            <h1 id="hero-title">
-              <span>板前料理</span>
-              <strong>渥美</strong>
-              <small>ITAMAERYORI ATSUMI · OMAKASE RESTAURANT</small>
-            </h1>
+            <h1><small>板前料理</small>渥美<small>ITAMAERYORI ATSUMI</small></h1>
             <p className="hero-line">北海道の旬を、<br />一皿ずつ、丁寧に。</p>
             <p className="hero-lead">
               すすきの駅から徒歩3分。北海道の魚介を中心に、<br />仕入れと素材に合わせた板前料理をお楽しみください。
@@ -213,7 +209,7 @@ export default function Home() {
             <article><span>二</span><h3>板前の火入れ</h3><p>鮮度だけに頼らず、焼き、酒焼き、揚げなど素材に合う仕事を選びます。</p></article>
             <article><span>三</span><h3>一品とおまかせ</h3><p>好みで選ぶ一品料理と、旬の流れを楽しむおまかせコースがあります。</p></article>
           </div>
-        </section>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="板前料理渥美の料理・店内写真" width="1179" height="877" loading="lazy" /><figcaption>板前料理渥美</figcaption></figure>
 
         <section className="section-ink" id="cuisine">
           <SectionTitle index="02" en="SEASONAL CUISINE" light>北海道の海から、今夜の一皿へ。</SectionTitle>
